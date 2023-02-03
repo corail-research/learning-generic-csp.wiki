@@ -72,6 +72,11 @@ Variables can be integers:
       <domain for="x[9]"> 160..657 </domain>
 </array>
 ```
+In arrays, the variable domains can be assigned to more than one variable at a time. For example:
+- ` <domain for="e[5] e[8]"> 0..15 </domain>` assigns the domain [1, 2, 3, ..., 14, 15] to variables e[5] and e[8]
+- ` <array id="x" size="[10]"> 1..100 </array> `: array of size 10 where all variables can take values 1 - 100
+- `<array id="y" size="[5][8]"> 0 1 </array>`: 5 x 8 array of binary variables
+
 For more detail about the domains, please refer to the [XCSP3 variable doc](https://www.xcsp.org/specifications/variables/)
 
 ## Constraints
