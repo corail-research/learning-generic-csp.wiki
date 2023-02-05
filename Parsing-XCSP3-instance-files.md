@@ -77,6 +77,23 @@ In arrays, the variable domains can be assigned to more than one variable at a t
 - ` <array id="x" size="[10]"> 1..100 </array> `: array of size 10 where all variables can take values 1 - 100
 - `<array id="y" size="[5][8]"> 0 1 </array>`: 5 x 8 array of binary variables
 
+Other examples include:
+
+```
+<array id="x" size="[3][5]"> 
+  <domain for="x[0][]"> 1..10 </domain>
+  <domain for="x[1][]"> 1..20 </domain>
+  <domain for="x[2][]"> 1..15 </domain>
+</array> 
+<array id="y" size="[10]"> 
+  <domain for="y[4]"> 0 1 </domain> 
+  <domain for="others"> 2 4 6 </domain>
+</array> 
+<array id="z" size="[5][5][5]"> 
+  <domain for="z[][0..1][] z[][2][2..4]"> 0..10 </domain> 
+  <domain for="others"> 0 1 </domain>
+</array>
+```
 For more detail about the domains, please refer to the [XCSP3 variable doc](https://www.xcsp.org/specifications/variables/)
 
 ## Constraints
